@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>ONG</title>
+</head>
+<body>
+    <header>
+    <nav>
+        <a href="inicio" class="logo">ONG</a>
+
+        <button id="boton-menu" class="boton-menu">☰</button>
+
+        <ul class="menu">
+            <li><a href="inicio">Inicio</a></li>
+            <li><a href="nosotros">Sobre nosotros</a></li>
+            <li><a href="impacto">Impacto</a></li>
+            <li><a href="contacto">Contacto</a></li>
+        </ul>
+    </nav>
+    </header>
+
+    <main>
+        <section id="inicio" class="hero">
+            <div class="contenido-hero">
+                <h1>Tu ayuda puede cambiar una vida</h1>
+                <p>Colaborá con nuestra ONG</p>
+                <button id="boton-donar" class="boton-principal">Donar</button>
+            </div>
+        </section>
+
+        <section id="nosotros" class="seccion">
+            <h2>Sobre nosotros</h2>
+            <p class="descripcion">Queremos cumplir nuestro sueño de ayudar a las personas en situación de vulnerabilidad a recuperar su dignidad. Sumate para transformar.</p>
+            <div class="contenedor-nosotros">
+                <div class="texto-nosotros">
+                    <h3>Nuestra misión</h3>
+                    <p>En Fundación Ptenciar Solidario somos articuladroes con impacto social. Acompañamos el fortalecimiento de ONG en su gestion diaria, comunicación institucional, voluntariado y desarrollo de fondos, con el objetivo que pueden lograr un crecimiento sustentable con foco social.</p>
+                </div>
+
+                <div class="contenedor-video">
+                    <video controls>
+                        <source src="video.mp4" type="video/mp4">
+                        Tu navegador no soporta la reproducción de video.
+                    </video>
+            </div>
+        </section>
+        
+        <section id="impacto" class="seccion" class="seccion-impacto">
+            <h2>Calculadora de impacto</h2>
+            <p>Descubrí como puede ayudar tu donación</p>
+            <br>
+            <button id="abrir-calculadora" class="boton-principal">Calcular mi impacto</button>
+        </section>
+        
+        <section id="contacto" class="seccion">
+            <h2>Formulario de contacto</h2>
+            <form id="formulario-contacto">
+                <div class="campo">
+                    <label for="nombre">Nombre:</label>
+                    <input type="text" id="nombre" name="nombre" required>
+                    <label for="email">Email:</label>
+                    <input type="email" id="email" name="email" required>
+                    <label for="mensaje">Mensaje:</label>
+                    <textarea id="mensaje" name="mensaje" required></textarea>
+                </div>
+                <button type="submit" class="boton-principal">Enviar</button>
+                <p id="mensaje-formulario"></p>
+            </form>
+        </section>
+    </main>
+    <footer>
+        <div class="contenido-footer">
+            <div>
+                <h3>ONG</h3>
+                <p>Buenos Aires, Argentina</p>
+                <p>contacto@ong.com.ar</p>
+            </div>
+        </div>
+        <p class="copyright">2026 ONG</p>
+    </footer>
+    <button id="volver-arriba">↑</button>
+
+    <div id="modal" class="modal">
+        <div class="contenido-modal">
+            <button id="cerrar-modal" class="cerrar-modal">X</button>
+
+            <h2>Calculadora de impacto</h2>
+            <p>Ingresá el monto que querés donar:</p>
+            <input type="number" id="monto" placeholder="Monto en pesos" min="1">
+            <button id="calcular" class="boton-principal">Calcular</button>
+            <p id="resultado"></p>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
